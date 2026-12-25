@@ -1,0 +1,17 @@
+= Basic Authentication
+
+`Inane\Auth\Http\BasicAuth` creates and reads HTTP Basic authorisation tokens.
+
+[source,php]
+----
+use Inane\Auth\Http\BasicAuth;
+
+$auth = new BasicAuth('alice', 'secret');
+$header = (string)$auth; // "Basic YWxpY2U6c2VjcmV0"
+
+$parsed = BasicAuth::fromToken($header);
+echo $parsed->getUsername(); // alice
+----
+
+`BasicAuth::encodeBasicAuth($username, $password)` returns a token string and `BasicAuth::decodeBasicAuth($token)` returns
+the `username` and `password`, or `null` if the token is invalid. The token must include the `Basic` prefix.

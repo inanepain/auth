@@ -33,3 +33,7 @@ include::part/install.adoc[leveloffset=+1]
 <<<
 
 include::part/two-factor.adoc[leveloffset=+1]
+
+<<<
+
+include::part/basic-auth.adoc[leveloffset=+1]

@@ -22,6 +22,9 @@
 :revnumber: 1.4.0-dev
 :revdate: 2026-xx-xx
 
+* update: `BasicAuth::decodeBasicAuth` returns `null` for a token without a scheme prefix.
+* update: requires PHP 8.6.
+
 :leveloffset!:
 :leveloffset: +2
 

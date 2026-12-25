@@ -4,19 +4,30 @@ Generating and verifying tokens and pins.
 
 == Generate Token
 
+A new random secret is generated when no key is passed as the first argument. The `name` identifies the account and the
+`issuer` your application.
+
 [source,php]
 ----
-$token = new \Inane\Auth\TwoFactor\Token('Inane');
-echo "$token";
+use Inane\Auth\TwoFactor\Token;
+
+$token = new Token(name: 'alice@example.com', issuer: 'Inane');
+echo "$token"; // the secret key, store it with the account
 ----
 
 == Verify OTP
 
 [source,php]
 ----
-$otp = new \Inane\Auth\TwoFactor\OneTimePin($token);
+use Inane\Auth\TwoFactor\OneTimePin;
+
+$otp = new OneTimePin($token);
 $valid = $otp->verifyOTP('612777');
 ----
+
+To use a stored secret key: `OneTimePin::fromTokenKey($key, 'alice@example.com')`.
+
+`getOTP` returns the current pin. `verifyOTP` also accepts pins up to four 30 second steps either side of now.
 
 == QRCode URL
 
