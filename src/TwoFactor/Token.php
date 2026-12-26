@@ -9,7 +9,7 @@
  *
  * $Date$
  *
- * PHP version 8.5
+ * PHP version 8.6
  *
  * @author   Philip Michael Raab<philip@cathedral.co.za>
  * @package  inanepain\auth
@@ -42,7 +42,7 @@ use const true;
  *
  * Create a new TwoFactor Token (secret).
  *
- * @version 0.3.0
+ * @version $Version$
  */
 class Token implements Stringable {
     #region Character Flags

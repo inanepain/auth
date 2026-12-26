@@ -9,7 +9,7 @@
  *
  * $Date$
  *
- * PHP version 8.5
+ * PHP version 8.6
  *
  * @author   Philip Michael Raab<philip@cathedral.co.za>
  * @package  inanepain\auth
@@ -38,7 +38,7 @@ use const null;
 /**
  * Basic Authorisation
  *
- * @version 1.0.0
+ * @version $Version$
  */
 class BasicAuth implements Stringable {
     /**
